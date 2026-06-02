@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея Природы</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1><i class="fas fa-camera"></i> Фотогалерея Природы</h1>
+            <p class="subtitle">Потрясающие мгновения, запечатленные объективом</p>
+        </div>
+        <nav class="main-nav">
+            <ul class="nav-grid">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="gallery.html" class="nav-link active"><i class="fas fa-camera"></i> Галерея</a></li>
+                <li><a href="contacts.html" class="nav-link"><i class="fas fa-envelope"></i> Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="gallery-wrapper">
+        <div class="controls-panel">
+            <div class="stats">
+                <span class="stat-item"><i class="fas fa-image"></i> Всего фото: <span id="image-counter">0</span></span>
+                <span class="stat-item"><i class="fas fa-heart text-danger"></i> Всего лайков: <span id="total-likes">0</span></span>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="mountains">Горы</button>
+                <button class="filter-btn" data-filter="forest">Леса</button>
+                <button class="filter-btn" data-filter="water">Вода</button>
+            </div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="mountains">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Величественные Доломитовые Альпы на рассвете">
+                <div class="item-info">
+                    <h3>Альпийские вершины</h3>
+                    <p>Категория: Горы</p>
+                    <button class="like-btn"><i class="far fa-heart"></i> <span class="likes-count">12</span></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="forest">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Солнечные лучи пробиваются сквозь туманный лес">
+                <div class="item-info">
+                    <h3>Таинственный бор</h3>
+                    <p>Категория: Леса</p>
+                    <button class="like-btn"><i class="far fa-heart"></i> <span class="likes-count">24</span></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="water">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800" alt="Мощный водопад в зеленых горах">
+                <div class="item-info">
+                    <h3>Дикий водопад</h3>
+                    <p>Категория: Вода</p>
+                    <button class="like-btn"><i class="far fa-heart"></i> <span class="likes-count">18</span></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="mountains">
+                <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=800" alt="Заснеженные пики горного хребта">
+                <div class="item-info">
+                    <h3>Снежные великаны</h3>
+                    <p>Категория: Горы</p>
+                    <button class="like-btn"><i class="far fa-heart"></i> <span class="likes-count">35</span></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="forest">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=800" alt="Панорама хвойного леса сверху">
+                <div class="item-info">
+                    <h3>Хвойный океан</h3>
+                    <p>Категория: Леса</p>
+                    <button class="like-btn"><i class="far fa-heart"></i> <span class="likes-count">15</span></button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="water">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Бирюзовое горное озеро на закате">
+                <div class="item-info">
+                    <h3>Зеркальное озеро</h3>
+                    <p>Категория: Вода</p>
+                    <button class="like-btn"><i class="far fa-heart"></i> <span class="likes-count">42</span></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Чудеса Дикой Природы. Разработано в рамках практических работ по веб-разработке.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
